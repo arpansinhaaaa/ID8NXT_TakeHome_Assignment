@@ -1,0 +1,9 @@
+# Dependencies (this project has none, but just in case)
+node_modules/
+
+# OS noise
+.DS_Store
+
+# Logs and local env
+*.log
+.env
